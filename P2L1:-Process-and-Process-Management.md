@@ -16,9 +16,16 @@ CPU는 프로세스가 Ready와 Running상태 일때 실행 시킬 수 있다. R
 프로세스가 CPU에 스케쥴링 되면, 프로세스는 프로그램 카운터에 의해 포인트 된 첫 명령어 부터 실행을 이어간다.  
   
 ![img](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/images/Chapter3/3_02_ProcessState.jpg)
-
-
-
+  
+### Process Creation  
+fork는 부모 PCB를 자식 PCB로 복사하는 행위이다. 자식은 fork된 이후 실행 명령을 이어간다.  
+exec는 
+  
+유닉스 기반에서 `init`가 시스템 부팅이 일어난 후 처음 시작되는 프로세스이다.  
+안드로이드 기반에서 OS는 `Zygote`를 새로운 앱이 생성 될 때 마다 fork한다.  
+따라서 `init`와 `Zygote`가 각각의 os에서 부터 부모 프로세스라 불릴 수 있다.  
+  
+     
 ---
 https://classroom.udacity.com/courses/ud923/lessons/2967618567/concepts/29774386000923  
 https://classroom.udacity.com/courses/ud923/lessons/2967618567/concepts/29638986030923  
