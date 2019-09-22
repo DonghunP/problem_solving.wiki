@@ -25,6 +25,14 @@ exec는
 안드로이드 기반에서 OS는 `Zygote`를 새로운 앱이 생성 될 때 마다 fork한다.  
 따라서 `init`와 `Zygote`가 각각의 os에서 부터 부모 프로세스라 불릴 수 있다.  
   
+### Scheduler  
+OS must be able to...
+**preempt** == interrupt and save current context  
+**schedule** == run scheduler to choose next process  
+**dispatch** == dispatch process on to the CPU & switch into its context   
+It should minimize the amount of time that it takes to perform these tasks!!  
+  
+  
      
 ---
 https://classroom.udacity.com/courses/ud923/lessons/2967618567/concepts/29774386000923  
