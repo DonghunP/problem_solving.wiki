@@ -4,6 +4,7 @@
   
 ### 설치방법
 ---
+
 #### Linux setup: Ubuntu on WSL
 1. [Install the Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10)  
 : 먼저 WSL for Window10을 설치한다.  
@@ -22,7 +23,8 @@
 When targeting WSL, you can avoid the copy operations that are necessary for building and IntelliSense when targeting remote Linux systems.`  
 : (원격 리눅스가 아닌) WSL을 타겟팅하면 빌드와 InterlliSence를 위한 복사 과정이 불필요하다 라고 나와있다.  
   
-(참고) 현재는 x64 설정에서만 빌드가 가능하다. 윈도우 콘솔 프로그램 처럼 콘솔 창이 뜨면서 실행 결과를 출력시켜주지는 않는다.
+(참고) 현재는 x64 설정에서만 빌드가 가능하다. 윈도우 콘솔 프로그램 처럼 콘솔 창이 뜨면서 실행 결과를 출력시켜주지는 않는다.(19.11.10)
   
+
 
  
