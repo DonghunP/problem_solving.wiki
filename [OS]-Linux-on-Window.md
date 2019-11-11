@@ -1,6 +1,6 @@
 `Windows Subsystem for Linux (WSL)`를 이용하면 Linux 시스템을 빌드하고 ~~실행이 가능하다~~.  
     
-Light-weight Linux 환경이 Window 내에서 어디 설치가 되는지는 모르겠지만, 기존의 원격(ssh)으로 리눅스 서버와 연결을하고 코드를 전송해서 빌드를 하는 번거로움은 사라졌다.  
+(Lightweight라 불리는) Linux 환경이 Window 내에서 어디 설치가 되는지는 모르겠지만, 기존의 원격(ssh)으로 리눅스 서버와 연결을하고 코드를 전송해서 빌드를 하는 번거로움은 사라졌다.  
   
 ### 설치방법
 ---
